@@ -17,6 +17,8 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
+import org.eclipse.core.databinding.observable.ChangeEvent;
+import org.eclipse.core.databinding.observable.IChangeListener;
 import org.eclipse.core.runtime.Path;
 import org.eclipse.dltk.core.IBuildpathEntry;
 import org.eclipse.dltk.internal.corext.buildpath.BuildpathModifier;
@@ -25,7 +27,6 @@ import org.eclipse.dltk.internal.ui.wizards.buildpath.BPListElementAttribute;
 import org.eclipse.dltk.internal.ui.wizards.dialogfields.ListDialogField;
 import org.eclipse.php.internal.core.includepath.IncludePathManager;
 import org.eclipse.php.internal.ui.PHPUIMessages;
-import org.eclipse.ui.internal.IChangeListener;
 
 public class PHPBuildPathSourcePage extends PHPSourceContainerWorkbookPage {
 
@@ -97,8 +98,9 @@ public class PHPBuildPathSourcePage extends PHPSourceContainerWorkbookPage {
 				removeFromIncludePath = IncludePathUtils.openConfirmationDialog(getShell(),
 						PHPUIMessages.IncludePath_RemoveEntryTitle,
 						PHPUIMessages.IncludePath_RemoveEntryFromIncludePathMessage); //
+				ChangeEvent evt = new ChangeEvent();
 				for (IChangeListener listener : removedElementListeners) {
-					listener.update(true);
+					listener.handleEvent(evt);
 				}
 			}
 			fFoldersList.removeElements(selElements);

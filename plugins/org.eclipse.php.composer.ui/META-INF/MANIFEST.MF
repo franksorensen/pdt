@@ -36,7 +36,7 @@ Require-Bundle: org.eclipse.ui.forms,
  org.eclipse.terminal.control,
  org.eclipse.ui.genericeditor,
  org.eclipse.ui.editors
-Bundle-RequiredExecutionEnvironment: JavaSE-21
+Bundle-RequiredExecutionEnvironment: JavaSE-25
 Bundle-ActivationPolicy: lazy
 Export-Package: 
  org.eclipse.php.composer.ui,

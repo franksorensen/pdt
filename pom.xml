@@ -11,7 +11,7 @@
 
 	<!-- this is the parent POM from which all modules inherit common settings -->
 	<properties>
-		<tycho-version>5.0.1</tycho-version>
+		<tycho-version>5.0.4</tycho-version>
 		<antrun-version>3.2.0</antrun-version>
 		<maven.test.failure.ignore>true</maven.test.failure.ignore>
 		<test.vmargs>-server -Declipse.consoleLog=true</test.vmargs>
@@ -28,13 +28,13 @@
 		<sonar.host.url>https://sonarcloud.io</sonar.host.url>
 		<sonar.junit.reportPaths>${maven.multiModuleProjectDirectory}/tests/org.eclipse.php.core.tests/target/surefire-reports,${maven.multiModuleProjectDirectory}/tests/org.eclipse.php.ui.tests/target/surefire-reports,${maven.multiModuleProjectDirectory}/tests/org.eclipse.php.composer.tests/target/surefire-reports,${maven.multiModuleProjectDirectory}/tests/org.eclipse.php.composer.api.tests/target/surefire-reports,${maven.multiModuleProjectDirectory}/tests/org.eclipse.php.formatter.core.tests/target/surefire-reports,${maven.multiModuleProjectDirectory}/tests/org.eclipse.php.profile.core.tests/target/surefire-reports,${maven.multiModuleProjectDirectory}/tests/org.eclipse.php.refactoring.core.tests/target/surefire-reports</sonar.junit.reportPaths>
 		<sonar.skippedModules>org.eclipse.php.core.performance.tests,org.eclipse.php,features,org.eclipse.php.repository,org.eclipse.php.core.parser</sonar.skippedModules>
-		<sonar.java.source>21</sonar.java.source>
-		<sonar.java.target>21</sonar.java.target>
+		<sonar.java.source>25</sonar.java.source>
+		<sonar.java.target>25</sonar.java.target>
 		
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<tycho.scmUrl>scm:git:https://github.com/eclipse/pdt.git</tycho.scmUrl>
 		<tycho.testArgLine />
-		<jacoco.version>0.8.14</jacoco.version>
+		<jacoco.version>0.8.16</jacoco.version>
 		<eclipseNext>false</eclipseNext>
 		<p2.mirrorsPrefix>/tools/pdt/updates/8.4/</p2.mirrorsPrefix>
 		<p2.statsURI>https://download.eclipse.org/stats</p2.statsURI>
@@ -144,7 +144,7 @@
 				<artifactId>target-platform-configuration</artifactId>
 				<version>${tycho-version}</version>
 				<configuration>
-					<executionEnvironmentDefault>>JavaSE-21</executionEnvironmentDefault>
+					<executionEnvironmentDefault>>JavaSE-25</executionEnvironmentDefault>
 					<environments>
 						<environment>
 							<os>win32</os>
@@ -231,7 +231,7 @@
 				</property>
 			</activation>
 			<properties>
-				<eclipse.name>2026-06</eclipse.name>
+				<eclipse.name>2027-03</eclipse.name>
 			</properties>
 			<modules>
 				<module>dev/org.eclipse.php.target.next</module>
@@ -263,7 +263,7 @@
 				</property>
 			</activation>
 			<properties>
-				<eclipse.name>2026-03</eclipse.name>
+				<eclipse.name>2026-12</eclipse.name>
 			</properties>
 			<modules>
 				<module>dev/org.eclipse.php.target.current</module>

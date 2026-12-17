@@ -6,6 +6,6 @@ Bundle-Vendor: %providerName
 Bundle-SymbolicName: org.eclipse.php.core.parser
 Bundle-Version: 8.5.0.qualifier
 Bundle-Localization: plugin
-Bundle-RequiredExecutionEnvironment: JavaSE-21
+Bundle-RequiredExecutionEnvironment: JavaSE-25
 Export-Package: java_cup,
  java_cup.runtime
