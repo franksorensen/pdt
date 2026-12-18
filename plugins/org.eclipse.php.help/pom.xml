@@ -106,7 +106,7 @@
 							<url>http://download.eclipse.org/releases/${eclipse.name}</url>
 						</repository>
 					</repositories>
-					<executionEnvironment>JavaSE-21</executionEnvironment>
+					<executionEnvironment>JavaSE-25</executionEnvironment>
 				</configuration>
 				<executions>
 					<execution>

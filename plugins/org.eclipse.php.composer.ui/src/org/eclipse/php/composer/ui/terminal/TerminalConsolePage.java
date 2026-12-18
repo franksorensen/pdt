@@ -12,6 +12,7 @@
  *******************************************************************************/
 package org.eclipse.php.composer.ui.terminal;
 
+import java.awt.Composite;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
@@ -26,8 +27,6 @@ import org.eclipse.jface.action.*;
 import org.eclipse.swt.SWT;
 import org.eclipse.swt.layout.FillLayout;
 import org.eclipse.swt.layout.GridData;
-import org.eclipse.swt.widgets.Composite;
-import org.eclipse.swt.widgets.Control;
 import org.eclipse.terminal.connector.ITerminalConnector;
 import org.eclipse.terminal.connector.TerminalState;
 import org.eclipse.terminal.control.ITerminalListener;
@@ -38,7 +37,6 @@ import org.eclipse.terminal.internal.control.impl.TerminalPlugin;
 import org.eclipse.terminal.internal.preferences.ITerminalConstants;
 import org.eclipse.terminal.view.ui.internal.actions.AbstractTerminalAction;
 import org.eclipse.terminal.view.ui.internal.actions.TerminalActionCopy;
-import org.eclipse.terminal.view.ui.internal.actions.TerminalActionCut;
 import org.eclipse.terminal.view.ui.internal.actions.TerminalActionPaste;
 import org.eclipse.ui.ISharedImages;
 import org.eclipse.ui.PlatformUI;
@@ -141,7 +139,7 @@ class TerminalConsolePage extends Page {
 		tViewCtrl.setInvertedColors(invert);
 
 		contextMenuManager = new MenuManager("#PopupMenu"); //$NON-NLS-1$
-		contextMenuManager.add(addAction(new TerminalActionCut(tViewCtrl)));
+		// contextMenuManager.add(addAction(new TerminalActionCut(tViewCtrl)));
 		contextMenuManager.add(addAction(new TerminalActionCopy(tViewCtrl)));
 		contextMenuManager.add(addAction(new TerminalActionPaste(tViewCtrl)));
 
