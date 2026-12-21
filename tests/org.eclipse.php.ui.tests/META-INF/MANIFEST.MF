@@ -21,4 +21,15 @@ Bundle-ActivationPolicy: lazy
 Bundle-RequiredExecutionEnvironment: JavaSE-25
 Bundle-Vendor: Eclipse PDT
 Export-Package: org.eclipse.php.ui.tests
-Import-Package: org.eclipse.php.formatter.ui.preferences
+Import-Package: org.eclipse.core.commands,
+ org.eclipse.core.commands.common,
+ org.eclipse.php.formatter.ui.preferences,
+ org.eclipse.swt,
+ org.eclipse.swt.custom,
+ org.eclipse.swt.events,
+ org.eclipse.swt.widgets,
+ org.eclipse.ui,
+ org.eclipse.ui.handlers,
+ org.eclipse.ui.part,
+ org.eclipse.ui.plugin,
+ org.eclipse.ui.services
