@@ -9,8 +9,7 @@ Bundle-Vendor: Eclipse PDT
 Bundle-Localization: plugin
 Require-Bundle: org.eclipse.core.runtime,
  org.eclipse.php.core,
- org.eclipse.jsch.core;bundle-version="1.5.900",
- com.jcraft.jsch;bundle-version="0.1.55"
+ org.eclipse.jsch.core
 Bundle-ActivationPolicy: lazy
 Export-Package: org.eclipse.php.internal.server.core;x-internal:=true,
  org.eclipse.php.internal.server.core.deploy;x-internal:=true,
@@ -20,3 +19,5 @@ Export-Package: org.eclipse.php.internal.server.core;x-internal:=true,
  org.eclipse.php.internal.server.core.types,
  org.eclipse.php.server.core.types
 Bundle-RequiredExecutionEnvironment: JavaSE-25
+Import-Package: com.jcraft.jsch,
+ org.eclipse.core.resources

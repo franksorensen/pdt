@@ -231,7 +231,7 @@
 				</property>
 			</activation>
 			<properties>
-				<eclipse.name>2027-03</eclipse.name>
+				<eclipse.name>2026-12</eclipse.name>
 			</properties>
 			<modules>
 				<module>dev/org.eclipse.php.target.next</module>
@@ -263,7 +263,7 @@
 				</property>
 			</activation>
 			<properties>
-				<eclipse.name>2026-12</eclipse.name>
+				<eclipse.name>2026-03</eclipse.name>
 			</properties>
 			<modules>
 				<module>dev/org.eclipse.php.target.current</module>
